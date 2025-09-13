@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\Biblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E43383F2-DBF6-4A38-879F-38A2DB5410D2}|Biblioteca\\Biblioteca.csproj|c:\\users\\pc\\source\\repos\\biblioteca\\biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43383F2-DBF6-4A38-879F-38A2DB5410D2}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43383F2-DBF6-4A38-879F-38A2DB5410D2}|Biblioteca\\Biblioteca.csproj|c:\\users\\pc\\source\\repos\\biblioteca\\biblioteca\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43383F2-DBF6-4A38-879F-38A2DB5410D2}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43383F2-DBF6-4A38-879F-38A2DB5410D2}|Biblioteca\\Biblioteca.csproj|c:\\users\\pc\\source\\repos\\biblioteca\\biblioteca\\lector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43383F2-DBF6-4A38-879F-38A2DB5410D2}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\lector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E43383F2-DBF6-4A38-879F-38A2DB5410D2}|Biblioteca\\Biblioteca.csproj|c:\\users\\pc\\source\\repos\\biblioteca\\biblioteca\\biblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E43383F2-DBF6-4A38-879F-38A2DB5410D2}|Biblioteca\\Biblioteca.csproj|solutionrelative:biblioteca\\biblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Biblioteca\\Biblioteca\\Libro.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Libro.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Biblioteca\\Biblioteca\\Libro.cs",
+              "RelativeToolTip": "Biblioteca\\Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T21:39:42.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lector.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Biblioteca\\Biblioteca\\Lector.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Lector.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Biblioteca\\Biblioteca\\Lector.cs",
+              "RelativeToolTip": "Biblioteca\\Lector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T21:09:36.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Biblioteca.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Biblioteca\\Biblioteca\\Biblioteca.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Biblioteca.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Biblioteca\\Biblioteca\\Biblioteca.cs",
+              "RelativeToolTip": "Biblioteca\\Biblioteca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:50:44.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Biblioteca\\Biblioteca\\Program.cs",
+              "RelativeDocumentMoniker": "Biblioteca\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Biblioteca\\Biblioteca\\Program.cs",
+              "RelativeToolTip": "Biblioteca\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T18:37:00.849Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
